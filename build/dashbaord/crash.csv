@@ -1,0 +1,13 @@
+test_id,test_name,status,timestamp,description,process_id,severity,recommendation
+0,Abort Signal,EXECUTED,2026-04-06 02:31:55,"Simulates std::abort() - abnormal program termination",19856,3,"Check for unhandled exceptions or resource leaks"
+1,Null Pointer Dereference,EXECUTED,2026-04-06 02:31:55,"Attempts to dereference a nullptr - causes SIGSEGV",19856,4,"Validate all pointer dereferences before access"
+2,Stack Overflow,EXECUTED,2026-04-06 02:31:55,"Infinite recursion causing stack exhaustion",19856,4,"Add recursion depth limit or increase ulimit -s"
+3,Invalid Memory Access,EXECUTED,2026-04-06 02:31:55,"Access to invalid memory address 0xDEADBEEF",19856,4,"Validate memory access bounds and permissions"
+4,Buffer Overflow,EXECUTED,2026-04-06 02:31:55,"Writing beyond allocated buffer bounds",19856,4,"Use bounds-checked functions or std::array"
+5,Double Free,EXECUTED,2026-04-06 02:31:55,"Deleting an already-deleted pointer",19856,3,"Track pointer ownership and use smart pointers"
+0,Abort Signal,EXECUTED,2026-04-06 02:36:24,"Simulates std::abort() - abnormal program termination",22260,3,"Check for unhandled exceptions or resource leaks"
+1,Null Pointer Dereference,EXECUTED,2026-04-06 02:36:24,"Attempts to dereference a nullptr - causes SIGSEGV",22260,4,"Validate all pointer dereferences before access"
+2,Stack Overflow,EXECUTED,2026-04-06 02:36:24,"Infinite recursion causing stack exhaustion",22260,4,"Add recursion depth limit or increase ulimit -s"
+3,Invalid Memory Access,EXECUTED,2026-04-06 02:36:24,"Access to invalid memory address 0xDEADBEEF",22260,4,"Validate memory access bounds and permissions"
+4,Buffer Overflow,EXECUTED,2026-04-06 02:36:24,"Writing beyond allocated buffer bounds",22260,4,"Use bounds-checked functions or std::array"
+5,Double Free,EXECUTED,2026-04-06 02:36:24,"Deleting an already-deleted pointer",22260,3,"Track pointer ownership and use smart pointers"

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\hp\Desktop\wetransfer_projet_w10_2026-04-05_1645\projet_w10\crash_simulator\build\CMakeFiles\aea08535bccd6f2c72b8bfd92389f2aa\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{64689A9D-AF30-3680-A9A7-15562E6AC94D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

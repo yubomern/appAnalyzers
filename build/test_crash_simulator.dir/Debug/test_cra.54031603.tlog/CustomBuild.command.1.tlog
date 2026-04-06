@@ -1,0 +1,10 @@
+^C:\USERS\HP\DESKTOP\WETRANSFER_PROJET_W10_2026-04-05_1645\PROJET_W10\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/hp/Desktop/wetransfer_projet_w10_2026-04-05_1645/projet_w10 -BC:/Users/hp/Desktop/wetransfer_projet_w10_2026-04-05_1645/projet_w10/build --check-stamp-file C:/Users/hp/Desktop/wetransfer_projet_w10_2026-04-05_1645/projet_w10/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
